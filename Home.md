@@ -1,1 +1,1 @@
-Welcome to the D2R-Traderie-Tracker-Frontend wiki!
+가급적 모든 작업은 AI의 코드 자동 생성을 이용하여 작업 되도록 함
